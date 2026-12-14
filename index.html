@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan — Designer, Editor & Creator</title>
+  <meta name="description" content="Freelance designer, video editor and content creator helping brands look sharp and communicate clearly.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo" aria-label="Back to top">AM<span>.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow reveal">Designer · Editor · Creator</p>
+        <h1 class="reveal">I design and edit stories that <span class="accent-text">stop the scroll.</span></h1>
+        <p class="hero-lead reveal">
+          I'm Alex, a freelance designer and video editor working with founders, brands and creators.
+          I turn scattered ideas into clear websites, sharp visuals and videos people actually finish watching.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#work" class="btn btn-primary">View Work</a>
+          <a href="#contact" class="btn btn-outline">Hire / Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Selected Work</h2>
+          <p>A mix of websites, brand design and video projects.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter-btn" data-filter="video design" aria-pressed="false">Video/Design</button>
+        </div>
+
+        <div class="work-grid" id="work-grid">
+          <article class="work-card reveal" data-cats="web">
+            <div class="work-thumb thumb-1" aria-hidden="true"></div>
+            <div class="work-body">
+              <span class="tag">Web</span>
+              <h3>Lumen Studio Site</h3>
+              <p>A portfolio site for an architecture studio, built for fast loads and easy project browsing.</p>
+              <button class="link-btn" data-project="0">View project →</button>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cats="video">
+            <div class="work-thumb thumb-2" aria-hidden="true"></div>
+            <div class="work-body">
+              <span class="tag">Video</span>
+              <h3>Brew Diaries</h3>
+              <p>A six-episode docuseries edit for a specialty coffee roaster, cut for YouTube and Reels.</p>
+              <button class="link-btn" data-project="1">View project →</button>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cats="design">
+            <div class="work-thumb thumb-3" aria-hidden="true"></div>
+            <div class="work-body">
+              <span class="tag">Design</span>
+              <h3>Northwind Rebrand</h3>
+              <p>Logo, type system and packaging refresh for a outdoor gear startup launching in three markets.</p>
+              <button class="link-btn" data-project="2">View project →</button>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cats="web design">
+            <div class="work-thumb thumb-4" aria-hidden="true"></div>
+            <div class="work-body">
+              <span class="tag">Web · Design</span>
+              <h3>Fable Podcast Hub</h3>
+              <p>Landing page and episode templates with a custom visual identity for a weekly interview show.</p>
+              <button class="link-btn" data-project="3">View project →</button>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cats="video">
+            <div class="work-thumb thumb-5" aria-hidden="true"></div>
+            <div class="work-body">
+              <span class="tag">Video</span>
+              <h3>Product Launch Reel</h3>
+              <p>A 60-second launch film combining motion graphics, product footage and a tight sound mix.</p>
+              <button class="link-btn" data-project="4">View project →</button>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cats="web">
+            <div class="work-thumb thumb-6" aria-hidden="true"></div>
+            <div class="work-body">
+              <span class="tag">Web</span>
+              <h3>Verde Clinic Booking</h3>
+              <p>A mobile-first booking flow that cut appointment drop-off by roughly a third.</p>
+              <button class="link-btn" data-project="5">View project →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>What I Offer</h2>
+          <p>Three focused ways to work together.</p>
+        </header>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-num">01</span>
+            <h3>Web Design</h3>
+            <p>Clean, fast websites and landing pages designed around what your visitors need to do next.</p>
+            <ul>
+              <li>Responsive layouts</li>
+              <li>Landing pages &amp; portfolios</li>
+              <li>Handoff-ready code</li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-num">02</span>
+            <h3>Video Editing</h3>
+            <p>Edits that hold attention, from short-form clips to long-form episodes with polished motion and sound.</p>
+            <ul>
+              <li>Short-form &amp; long-form</li>
+              <li>Motion graphics</li>
+              <li>Color &amp; audio cleanup</li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-num">03</span>
+            <h3>Content &amp; Brand Strategy</h3>
+            <p>A simple system for what you post, how it looks and how often, so your content builds momentum.</p>
+            <ul>
+              <li>Content calendars</li>
+              <li>Visual identity</li>
+              <li>Templates for your team</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <h2>Let's make something.</h2>
+          <p>Tell me about your project. I usually reply within two business days.</p>
+
+          <div class="copy-row">
+            <span class="copy-label">Email</span>
+            <span class="copy-value" id="email-value">hello@alexmorgan.studio</span>
+            <button class="copy-btn" id="copy-email" type="button">Copy</button>
+          </div>
+
+          <ul class="social-links">
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Behance</a></li>
+            <li><a href="#" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <small class="error" data-for="name"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <small class="error" data-for="email"></small>
+          </div>
+          <div class="field">
+            <label for="service">Service</label>
+            <select id="service" name="service">
+              <option value="">Choose one</option>
+              <option>Web Design</option>
+              <option>Video Editing</option>
+              <option>Content &amp; Brand Strategy</option>
+              <option>Something else</option>
+            </select>
+            <small class="error" data-for="service"></small>
+          </div>
+          <div class="field">
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <small class="error" data-for="message"></small>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send inquiry</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Alex Morgan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Project preview modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <div class="work-thumb modal-thumb" id="modal-thumb" aria-hidden="true"></div>
+      <span class="tag" id="modal-tag"></span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <a href="#contact" class="btn btn-primary" id="modal-cta">Start a similar project</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
